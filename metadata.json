@@ -1,0 +1,6 @@
+{
+  "name": "Animal Crossword Puzzle Maker",
+  "description": "Customize animal packs, words, clues, word bank & answer key",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
